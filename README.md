@@ -21,3 +21,10 @@ Output:
 - estimated total grams required to print (based on WASTE_PCT)
 - estimated print rate per hour
 - recommended check-ins during the print
+
+Clone the repository and in the directory run
+
+```
+>> javac PrintJobAL.java
+>> java PrintJobAL < sampleIn.txt
+```
